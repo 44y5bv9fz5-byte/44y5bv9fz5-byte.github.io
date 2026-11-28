@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>제이온유 | J ON U — 속눈썹 · 반영구 PMU 스튜디오</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23352F29'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='34' fill='%23F6EFE3' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+<meta name="description" content="경북 칠곡군 왜관읍 제이온유. 속눈썹 연장·펌, 반영구 PMU(눈썹·입술·아이라인), 속눈썹 수강. 미용 경력 10년 이상 대표원장 1:1 맞춤 디자인.">
+<meta name="theme-color" content="#F7F2EA">
+<meta property="og:title" content="제이온유 | J ON U">
+<meta property="og:description" content="속눈썹 연장·펌 · 반영구 PMU · 속눈썹 아카데미 — 칠곡 왜관 1층">
+<meta property="og:image" content="https://44y5bv9fz5-byte.github.io/assets/hero.jpg?v=2">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;600&family=Noto+Sans+KR:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F7F2EA;
+    --ivory:#FCFAF5;
+    --sand:#EFE7DA;
+    --line:#E3D9C9;
+    --brown:#8A5F3F;
+    --brown-deep:#6B4630;
+    --taupe:#352F29;
+    --taupe-2:#4A423A;
+    --gold:#BE9968;
+    --ink:#2E2721;
+    --muted:#7C7267;
+    --serif:'Noto Serif KR','Nanum Myeongjo','Apple SD Gothic Neo',serif;
+    --sans:'Noto Sans KR','Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    --header-h:58px;
+    --bar-h:78px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--cream);color:var(--ink);
+    font-family:var(--sans);font-weight:400;font-size:15px;line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom));
+    word-break:keep-all;overflow-x:clip;
+  }
+  img{display:block;max-width:100%}
+  figure{margin:0}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:430px;margin:0 auto;position:relative;background:var(--cream);overflow-x:clip}
+
+  /* ---------- header ---------- */
+  .hdr{
+    position:sticky;top:0;z-index:50;height:var(--header-h);
+    display:flex;align-items:center;gap:10px;padding:0 16px;
+    background:rgba(250,246,239,.97);backdrop-filter:saturate(140%) blur(16px);
+    -webkit-backdrop-filter:saturate(150%) blur(18px);
+    border-bottom:1px solid rgba(227,217,201,.65);
+  }
+  .mark{
+    width:32px;height:32px;border-radius:50%;flex:none;
+    background:var(--taupe);color:#F6EFE3;
+    display:grid;place-items:center;
+    font-family:var(--serif);font-size:15px;letter-spacing:.02em;
+  }
+  .brand{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+  .brand b{font-family:var(--serif);font-weight:600;font-size:16px;letter-spacing:.04em}
+  .brand span{font-size:8.5px;letter-spacing:.27em;color:var(--muted);text-transform:uppercase}
+  .hdr .spacer{flex:1}
+  .hdr-cta{
+    flex:none;background:var(--brown);color:#fff;border-radius:999px;
+    padding:9px 15px;font-size:12.5px;font-weight:500;letter-spacing:.01em;
+    box-shadow:0 4px 12px rgba(107,70,48,.22);
+  }
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;background:var(--cream);padding:0}
+  .hero-media{position:relative;height:310px;height:clamp(260px,33svh,320px);overflow:hidden;background:var(--sand)}
+  .hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 33%}
+  .hero-media::after{
+    content:"";position:absolute;inset:0;
+    background:
+      linear-gradient(180deg,rgba(28,23,18,.30) 0%,rgba(28,23,18,0) 32%),
+      linear-gradient(180deg,rgba(247,242,234,0) 70%,rgba(247,242,234,.5) 90%,var(--cream) 100%);
+  }
+  .hero-inner{
+    width:100%;padding:14px 22px 18px;color:var(--ink);
+  }
+  .pill{
+    display:inline-flex;align-items:center;gap:7px;
+    border:1px solid rgba(138,95,63,.3);border-radius:999px;
+    padding:5px 12px;font-size:10.5px;letter-spacing:.08em;
+    color:var(--brown-deep);background:rgba(255,255,255,.55);
+  }
+  .pill i{width:4px;height:4px;border-radius:50%;background:var(--brown);display:block}
+  .hero h1{
+    font-family:var(--serif);font-weight:400;
+    font-size:30px;line-height:1.42;letter-spacing:-.015em;
+    margin:12px 0 0;color:var(--ink);
+  }
+  .hero h1 em{font-style:normal;color:var(--brown)}
+  .hero p.lead{
+    margin:10px 0 0;font-size:12.5px;line-height:1.78;font-weight:300;
+    color:#5E564C;max-width:340px;
+  }
+  .hero-actions{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:7px;
+    border-radius:999px;font-size:13.5px;font-weight:500;letter-spacing:.01em;
+    padding:13px 16px;border:1px solid transparent;transition:transform .16s ease,background .16s ease;
+  }
+  .btn:active{transform:scale(.985)}
+  .btn-solid{background:var(--brown);color:#fff;box-shadow:0 6px 18px rgba(107,70,48,.22)}
+  .btn-ghost{border-color:rgba(138,95,63,.38);color:var(--brown-deep);background:#fff}
+  .btn svg{width:15px;height:15px;flex:none}
+  .hero-actions .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .hero-stats{
+    display:flex;flex-wrap:wrap;align-items:center;gap:0;
+    margin-top:12px;padding-top:11px;border-top:1px solid var(--line);
+    font-size:11px;color:var(--muted);letter-spacing:.02em;
+  }
+  .hero-stats b{font-family:var(--serif);font-size:13px;font-weight:500;color:var(--brown-deep);margin-right:4px}
+  .hero-stats i{font-style:normal;color:var(--line);margin:0 9px}
+
+  /* ---------- quick info strip ---------- */
+  .quick{
+    display:flex;justify-content:space-between;gap:6px;
+    padding:13px 18px;background:var(--ivory);
+    border-bottom:1px solid var(--line);
+  }
+  .quick div{font-size:11px;line-height:1.5;color:var(--muted);display:flex;flex-direction:column;gap:2px}
+  .quick b{font-size:11.5px;color:var(--ink);font-weight:500;letter-spacing:.01em}
+  .quick .dot{align-self:center;width:1px;height:24px;background:var(--line);flex:none}
+
+  /* ---------- sections ---------- */
+  section{padding:46px 20px}
+  .eyebrow{
+    font-size:10.5px;letter-spacing:.28em;color:var(--brown);
+    text-transform:uppercase;font-weight:500;margin:0 0 12px;
+  }
+  h2{
+    font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.46;
+    letter-spacing:-.015em;margin:0 0 12px;color:var(--ink);
+  }
+  .body-copy{font-size:13px;line-height:1.85;color:#5E564C;margin:0;font-weight:300}
+  .body-copy strong{font-weight:500;color:var(--ink)}
+
+  /* service heading — 두 줄 제목이 좁은 화면에서도 한 줄씩 유지되도록 */
+  .service h2{font-size:clamp(23px,6.6vw,26px)}
+
+  /* service cards */
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+  .card{
+    position:relative;border-radius:4px;overflow:hidden;background:var(--sand);
+    aspect-ratio:3/4;min-height:200px;isolation:isolate;
+  }
+  .card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card::after{
+    content:"";position:absolute;inset:0;z-index:1;
+    background:linear-gradient(180deg,rgba(20,16,12,0) 42%,rgba(20,16,12,.12) 60%,rgba(20,16,12,.78) 100%);
+  }
+  .card figcaption{position:absolute;left:12px;right:12px;bottom:12px;z-index:2;color:#FBF6ED}
+  .card figcaption b{display:block;font-family:var(--serif);font-size:14.5px;font-weight:500;letter-spacing:.02em}
+  .card figcaption span{display:block;font-size:10.5px;line-height:1.5;color:rgba(251,246,237,.78);margin-top:3px}
+  .card:hover img{transform:scale(1.03)}
+  .card--text{
+    display:flex;flex-direction:column;justify-content:flex-end;
+    background:linear-gradient(150deg,#8A5F3F,#6B4630);color:#FBF6ED;
+    padding:16px 18px;aspect-ratio:3/4;border-radius:4px;
+  }
+  .card--text b{font-family:var(--serif);font-size:15px;font-weight:500;display:block;letter-spacing:.02em}
+  .card--text span{font-size:10.5px;line-height:1.6;color:rgba(251,246,237,.8);display:block;margin-top:5px}
+  .card--text em{font-style:normal;font-size:9px;letter-spacing:.24em;color:rgba(251,246,237,.78);display:block;margin-bottom:auto}
+  .card.card--wide{grid-column:1/-1;aspect-ratio:2/1;min-height:0;padding:18px 18px 19px;justify-content:center;gap:6px}
+  .card.card--wide em{margin-bottom:0}
+
+  /* pmu dark */
+  .pmu{background:var(--taupe);color:#F4EEE5;padding:48px 20px 44px}
+  .pmu .eyebrow{color:var(--gold)}
+  .pmu h2{color:#F8F2E8}
+  .pmu .body-copy{color:rgba(244,238,229,.72)}
+  .pmu-list{margin:26px 0 0;padding:0;list-style:none;border-top:1px solid rgba(244,238,229,.16)}
+  .pmu-list li{
+    display:flex;gap:14px;padding:16px 0;border-bottom:1px solid rgba(244,238,229,.16);
+    align-items:flex-start;
+  }
+  .pmu-list .no{
+    font-family:var(--serif);font-size:11px;color:var(--gold);letter-spacing:.1em;
+    padding-top:3px;min-width:20px;
+  }
+  .pmu-list b{font-family:var(--serif);font-size:16px;font-weight:500;display:block;letter-spacing:.03em}
+  .pmu-list span{font-size:11.5px;line-height:1.65;color:rgba(244,238,229,.66);display:block;margin-top:3px}
+  .pmu .btn{margin-top:22px;background:#F4EEE5;color:#3A332C;border-color:transparent}
+  .pmu .btn svg{stroke:#3A332C}
+
+  /* academy */
+  .academy{background:var(--sand)}
+  .academy .split{display:grid;grid-template-columns:1fr;gap:18px;margin-top:22px}
+  .academy img{border-radius:4px;width:100%;height:300px;object-fit:cover;object-position:50% 100%}
+  /* 수강 사진: 핀셋 든 손과 아래쪽 속눈썹 도안까지 보이도록 아래 기준(100%) 크롭 */
+  .academy .shot{overflow:hidden;border-radius:4px;aspect-ratio:8/7;height:auto}
+  .academy .shot img{width:100%;height:100%;object-fit:cover;object-position:50% 100%;border-radius:0}
+  .academy .shot figcaption{position:absolute;right:12px;bottom:10px;font-size:10px;letter-spacing:.14em;color:rgba(251,246,237,.85)}
+  .class-list{list-style:none;margin:0;padding:0;border-top:1px solid rgba(138,95,63,.28)}
+  .class-list li{padding:13px 0;border-bottom:1px solid rgba(138,95,63,.22);display:flex;flex-direction:column;gap:2px}
+  .class-list b{font-family:var(--serif);font-size:15px;font-weight:500;color:var(--ink);letter-spacing:.02em}
+  .class-list span{font-size:11.5px;color:#6C6357;font-weight:300}
+
+  /* menu & price */
+  .price{background:var(--ivory)}
+  .price-tabs{display:flex;gap:7px;margin-top:22px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+  .price-tabs::-webkit-scrollbar{display:none}
+  .price-tabs button{
+    flex:none;appearance:none;-webkit-appearance:none;cursor:pointer;
+    font-family:var(--sans);font-size:12.5px;font-weight:500;letter-spacing:.01em;
+    color:var(--brown-deep);background:#fff;border:1px solid rgba(138,95,63,.3);
+    border-radius:999px;padding:9px 16px;line-height:1.2;
+    transition:background .18s ease,color .18s ease,border-color .18s ease;
+  }
+  .price-tabs button[aria-selected="true"]{background:var(--taupe);border-color:var(--taupe);color:#F8F2E8}
+  .price-panel[hidden]{display:none}
+  .price-panel h3{font-family:var(--serif);font-size:16.5px;font-weight:500;color:var(--ink);margin:26px 0 0;letter-spacing:-.005em}
+  .price-panel .sub{margin:6px 0 0;font-size:11.5px;line-height:1.7;color:var(--muted);font-weight:300}
+  .price-list{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--line)}
+  .price-list li{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+  .price-list .nm{min-width:0}
+  .price-list .nm b{display:block;font-size:13.5px;font-weight:500;color:#332C25;letter-spacing:.01em}
+  .price-list .nm span{display:block;font-size:11px;color:var(--muted);font-weight:300;margin-top:3px}
+  .price-list .tag{
+    display:inline-block;font-style:normal;font-size:9.5px;font-weight:500;letter-spacing:.02em;
+    color:var(--brown);background:#F4EADB;border-radius:3px;padding:2px 6px;margin-left:5px;vertical-align:1px;
+  }
+  .price-list .amt{flex:none;text-align:right;font-size:14px;font-weight:500;color:var(--brown-deep);white-space:nowrap;letter-spacing:.01em;padding-top:1px}
+  .price-list .amt i{font-style:normal;font-size:11px;font-weight:400;color:var(--muted);margin-left:1px}
+  .price-note{margin:12px 0 0;font-size:11px;line-height:1.75;color:var(--muted);font-weight:300}
+
+  /* director */
+  .tbl{margin-top:20px;border-top:1px solid var(--line)}
+  .tbl .tr{display:grid;grid-template-columns:74px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);align-items:start}
+  .tbl .th{font-size:10.5px;letter-spacing:.16em;color:var(--brown);padding-top:3px;font-weight:500}
+  .tbl .td{font-size:13px;line-height:1.7;color:#40382F}
+  .portrait{margin:14px 0 0;border-radius:6px;overflow:hidden;background:var(--sand)}
+  .portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+  /* 대표원장: 제목 왼쪽 · 사진 오른쪽 아담 배치 */
+  .director-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px}
+  .director-head__txt{flex:1 1 auto;min-width:0}
+  .director-head .eyebrow{margin:0 0 8px}
+  .director-head h2{margin:0}
+  .director-name{margin:8px 0 0;font-family:var(--serif);font-size:16px;font-weight:500;letter-spacing:.1em;color:var(--brown-deep)}
+  .director-head .portrait{flex:0 0 auto;width:clamp(110px,33%,132px);margin:0}
+  .director-head .portrait img{height:auto;border-radius:6px;display:block}
+
+  /* space gallery */
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+  .gallery figure{margin:0}
+  .gallery img{border-radius:4px;width:100%;height:190px;object-fit:cover}
+  .gallery figcaption{font-size:10.5px;color:var(--muted);margin-top:7px;letter-spacing:.02em}
+
+  /* december banner */
+  .december{position:relative;border-radius:4px;overflow:hidden;margin:0 20px 0;isolation:isolate}
+  .december img{width:100%;height:225px;object-fit:cover;object-position:50% 42%;filter:brightness(1.28) saturate(1.05)}
+  .december .cap{
+    position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:flex-end;
+    gap:10px;padding:14px 15px;background:linear-gradient(180deg,rgba(20,17,14,0),rgba(20,17,14,.72));
+    color:#FBF6ED;
+  }
+  .december .cap b{font-family:var(--serif);font-size:14px;font-weight:500;letter-spacing:.03em}
+  .december .cap a{font-size:11px;border:1px solid rgba(251,246,237,.55);border-radius:999px;padding:6px 11px;flex:none}
+
+  /* reservation */
+  .resv{background:var(--ivory)}
+  .resv-cards{display:grid;gap:10px;margin-top:24px}
+  .r-card{
+    border:1px solid var(--line);border-radius:4px;padding:17px 16px 15px;background:#fff;
+    display:flex;flex-direction:column;gap:4px;
+  }
+  .r-card .label{font-size:9.5px;letter-spacing:.26em;color:var(--brown);font-weight:500;text-transform:uppercase}
+  .r-card b{font-family:var(--serif);font-size:16px;font-weight:500;letter-spacing:.01em;margin-top:2px}
+  .r-card p{margin:2px 0 12px;font-size:12px;line-height:1.7;color:#6A6157;font-weight:300}
+  .r-card .btn{font-size:13px;padding:12px;margin-top:auto}
+  .r-card .btn-line{background:transparent;border-color:var(--brown);color:var(--brown-deep)}
+  .deposit{
+    margin-top:16px;border:1px dashed #D9C7AC;border-radius:4px;background:#FBF5EC;
+    padding:15px 15px 14px;
+  }
+  .deposit b{display:block;font-size:12.5px;font-weight:600;letter-spacing:.02em;margin-bottom:7px;color:#6B4630}
+  .deposit p{margin:0;font-size:12px;line-height:1.8;color:#5E5449;font-weight:300}
+  .deposit p+p{margin-top:6px}
+  .deposit .amt{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;color:#3F362D;padding:3px 0}
+  .deposit .amt span{flex:none;font-weight:400}
+  .notice{
+    display:flex;gap:9px;margin-top:16px;padding:13px 14px;background:var(--sand);border-radius:4px;
+    font-size:11.5px;line-height:1.7;color:#584F44;font-weight:300;
+  }
+  .notice svg{flex:none;width:15px;height:15px;margin-top:2px;stroke:#8A5F3F}
+
+  /* location */
+  .loc-rows{margin-top:20px;border-top:1px solid var(--line)}
+  .loc-row{display:grid;grid-template-columns:66px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .loc-row .th{font-size:10px;letter-spacing:.12em;color:var(--brown);padding-top:4px;font-weight:500;white-space:nowrap}
+  .loc-row .td{font-size:12.5px;line-height:1.75;color:#40382F}
+  .loc-row .td b{font-weight:500}
+  .loc-row .td em{font-style:normal;color:var(--brown);font-size:11.5px}
+  .loc-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+  .loc-actions .btn{font-size:12.5px;padding:12px 10px;border-color:var(--brown);color:var(--brown-deep)}
+  .loc-actions .btn-solid{background:var(--brown);color:#fff;border-color:var(--brown)}
+
+  /* faq */
+  .faq{background:var(--ivory)}
+  .faq details{border:1px solid var(--line);border-radius:4px;background:#fff;margin-top:10px;overflow:hidden}
+  .faq summary{
+    list-style:none;cursor:pointer;padding:16px 44px 16px 16px;position:relative;
+    font-size:13px;font-weight:500;color:#3B332B;letter-spacing:.01em;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{
+    content:"";position:absolute;right:18px;top:50%;width:7px;height:7px;
+    border-right:1.4px solid #A2937F;border-bottom:1.4px solid #A2937F;
+    transform:translateY(-70%) rotate(45deg);transition:transform .2s ease;
+  }
+  .faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+  .faq .ans{padding:0 16px 16px;font-size:12px;line-height:1.8;color:#5E564C;font-weight:300}
+  .faq .ans a{color:var(--brown-deep);border-bottom:1px solid rgba(138,95,63,.35)}
+
+  /* footer */
+  footer{background:var(--taupe);color:rgba(244,238,229,.72);padding:32px 20px 30px}
+  footer .fmark{display:flex;align-items:center;gap:10px;color:#F6EFE3;margin-bottom:14px}
+  footer .fmark .mark{background:rgba(244,238,229,.12);border:1px solid rgba(244,238,229,.25);color:#F6EFE3}
+  footer .fmark b{font-family:var(--serif);font-size:15px;font-weight:500;letter-spacing:.05em}
+  footer .fmark span{font-size:8.5px;letter-spacing:.26em;color:rgba(244,238,229,.55);display:block}
+  footer p{margin:0;font-size:11px;line-height:1.85;font-weight:300}
+  footer .flinks{display:flex;gap:14px;margin-top:14px;flex-wrap:wrap}
+  footer .flinks a{font-size:11px;color:rgba(244,238,229,.85);border-bottom:1px solid rgba(244,238,229,.25);padding-bottom:1px}
+  footer .copy{margin-top:18px;font-size:10px;letter-spacing:.1em;color:rgba(244,238,229,.35)}
+
+  /* fixed bar */
+  .bar{
+    position:fixed;left:0;right:0;bottom:0;z-index:60;
+    background:rgba(252,250,245,.94);backdrop-filter:blur(16px) saturate(160%);
+    -webkit-backdrop-filter:blur(16px) saturate(160%);
+    border-top:1px solid rgba(227,217,201,.9);
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  }
+  .bar-in{max-width:430px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:8px}
+  .bar a{
+    display:flex;align-items:center;justify-content:center;gap:5px;
+    height:46px;border-radius:6px;background:#fff;border:1px solid var(--line);
+    font-size:12.5px;font-weight:500;color:#4A4038;letter-spacing:.01em;
+  }
+  .bar a svg{width:15px;height:15px;flex:none;stroke:#4A4038}
+  .bar a.primary{
+    background:var(--brown);border-color:var(--brown);color:#fff;
+    box-shadow:0 5px 16px rgba(107,70,48,.26);
+  }
+  .bar a.primary svg{stroke:#fff}
+  .bar a:active{transform:scale(.985)}
+
+  @media (min-width:430px){
+    body{background:#EDE5D9}
+    .wrap{box-shadow:0 0 40px rgba(80,60,40,.10)}
+    .bar{background:rgba(252,250,245,.96)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important;animation:none!important}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- header -->
+  <header class="hdr">
+    <div class="mark">J</div>
+    <div class="brand">
+      <b>제이온유</b>
+      <span>J ON U · BROW &amp; LASH</span>
+    </div>
+    <div class="spacer"></div>
+    <a class="hdr-cta" href="https://m.booking.naver.com/booking/13/bizes/993052?theme=place&amp;entry=pll&amp;lang=ko" target="_blank" rel="noopener">네이버 예약</a>
+  </header>
+
+  <!-- hero -->
+  <section class="hero">
+    <div class="hero-media">
+      <img src="assets/hero.jpg?v=2" alt="제이온유 브랜드 무드 — 자연스러운 눈매와 결" fetchpriority="high">
+    </div>
+    <div class="hero-inner">
+      <span class="pill"><i></i>칠곡 왜관 · 속눈썹 &amp; PMU 스튜디오</span>
+      <h1>속눈썹 &amp; 반영구 전문,<br><em>시술부터</em> 교육까지.</h1>
+      <p class="lead">속눈썹 연장·펌, 반영구 PMU(눈썹·입술·아이라인), 속눈썹 아카데미. 미용 경력 10년 이상 대표원장이 눈의 흐름을 읽고 1:1로 디자인합니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="https://m.booking.naver.com/booking/13/bizes/993052?theme=place&amp;entry=pll&amp;lang=ko" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+          네이버로 예약하기
+        </a>
+        <div class="row">
+          <a class="btn btn-ghost" href="https://pf.kakao.com/_vteSn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8 8 0 0 1-8 8H7l-4 3v-4.6A8 8 0 0 1 13 3a8 8 0 0 1 8 8.5z"/></svg>
+            카톡으로 상담
+          </a>
+          <a class="btn btn-ghost" href="https://m.place.naver.com/place/1082001272/home" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg>
+            네이버 톡톡
+          </a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <span><b>10년+</b>미용 경력</span><i>·</i>
+        <span><b>1:1</b>맞춤 디자인</span><i>·</i>
+        <span><b>4.85</b>네이버 리뷰 116</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- quick info -->
+  <div class="quick">
+    <div><b>월–금 10:00–21:00</b><span>토 10:00–17:00 · 일 휴무</span></div>
+    <span class="dot"></span>
+    <div><b>주차 1대 무료</b><span>가게 바로 앞</span></div>
+    <span class="dot"></span>
+    <div><b>칠곡 왜관 1층</b><span>버거킹 뒤쪽</span></div>
+  </div>
+
+  <!-- service -->
+  <section class="service">
+    <p class="eyebrow">Service</p>
+    <h2>속눈썹부터 반영구까지,<br>맞춤 디자인</h2>
+    <p class="body-copy">10년 이상 경력의 속눈썹 전문샵 제이온유.<br>개인의 눈매와 자연모 컨디션, 원하는 스타일을 고려하여 <strong>1:1 맞춤 시술</strong>을 진행합니다.</p>
+
+    <div class="cards">
+      <figure class="card">
+        <img src="assets/lash-extension.jpg?v=2" alt="제이온유 속눈썹 연장 — 마스카라 한 듯 또렷한 포인트 연장" loading="lazy">
+        <figcaption><b>속눈썹 연장</b><span>눈매와 원하는 스타일에 맞춘 디자인 연장.</span></figcaption>
+      </figure>
+      <figure class="card">
+        <img src="assets/lash-lift.jpg?v=2" alt="제이온유 속눈썹 펌 — 자연스럽게 올라간 컬" loading="lazy">
+        <figcaption><b>속눈썹 펌</b><span>자연모의 방향과 컨디션을 고려한 맞춤 컬링.</span></figcaption>
+      </figure>
+      <div class="card card--text card--wide">
+        <em>PMU</em>
+        <b>반영구 눈썹 · 입술 · 아이라인</b>
+        <span>개인의 얼굴형과 피부 타입, 원하는 스타일을 고려하여 자연스럽고 완성도 높은 디자인을 완성합니다.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- menu & price -->
+  <section class="price" id="price">
+    <p class="eyebrow">Menu &amp; Price</p>
+    <h2>시술 안내와 가격</h2>
+    <p class="body-copy">네이버 예약에 등록된 실제 메뉴와 금액입니다.<br>처음이시라면 어떤 시술이 맞을지 <strong>카카오채널 상담</strong>에서 먼저 정하시고, 예약하셔도 됩니다.</p>
+
+    <div class="price-tabs" role="tablist" aria-label="시술 구분">
+      <button type="button" role="tab" id="ptab-vip" aria-controls="price-vip" aria-selected="true">원장님</button>
+      <button type="button" role="tab" id="ptab-staff" aria-controls="price-staff" aria-selected="false">실장님</button>
+      <button type="button" role="tab" id="ptab-member" aria-controls="price-member" aria-selected="false">회원권</button>
+    </div>
+
+    <div class="price-panel" id="price-vip" role="tabpanel" aria-labelledby="ptab-vip">
+      <h3>원장님 시술</h3>
+      <p class="sub">미용 경력 10년 이상 대표원장이 직접 진행합니다.</p>
+      <ul class="price-list">
+        <li><div class="nm"><b>베이직 연장</b><span>LED+2만</span></div><div class="amt">50,000<i>원</i></div></li>
+        <li><div class="nm"><b>더블 연장</b><span>숱추가 150%</span></div><div class="amt">55,000<i>원</i></div></li>
+        <li><div class="nm"><b>더블 연장</b><span>숱추가 200%</span></div><div class="amt">60,000<i>원</i></div></li>
+        <li><div class="nm"><b>마스카라 연장</b><span>픽서 포함</span></div><div class="amt">85,000<i>원</i></div></li>
+        <li><div class="nm"><b>연장 리터치</b><span>2주이내, 1회</span></div><div class="amt">25,000<i>원</i></div></li>
+        <li><div class="nm"><b>연장 제거</b></div><div class="amt">10,000<i>원</i></div></li>
+        <li><div class="nm"><b>필터래쉬</b><span>디자인 연장</span></div><div class="amt">60,000<i>원</i></div></li>
+        <li><div class="nm"><b>무드래쉬</b><span>디자인 연장</span></div><div class="amt">70,000<i>원</i></div></li>
+        <li><div class="nm"><b>베이직 펌</b></div><div class="amt">40,000<i>원</i></div></li>
+        <li><div class="nm"><b>클리닉 펌</b></div><div class="amt">45,000<i>원</i></div></li>
+        <li><div class="nm"><b>블랙틴팅 펌</b></div><div class="amt">45,000<i>원</i></div></li>
+        <li><div class="nm"><b>올인원 케어 펌</b></div><div class="amt">50,000<i>원</i></div></li>
+        <li><div class="nm"><b>펌포인트 연장</b><span>플럽펌</span></div><div class="amt">90,000<i>원</i></div></li>
+        <li><div class="nm"><b>LED 펌포인트 연장</b></div><div class="amt">80,000<i>원</i></div></li>
+      </ul>
+    </div>
+
+    <div class="price-panel" id="price-staff" role="tabpanel" aria-labelledby="ptab-staff" hidden>
+      <h3>실장님 시술</h3>
+      <p class="sub">실장님이 진행하는 시술 가격입니다.</p>
+      <ul class="price-list">
+        <li><div class="nm"><b>베이직 연장</b><span>LED+2만</span></div><div class="amt">40,000<i>원</i></div></li>
+        <li><div class="nm"><b>더블 연장</b><span>숱추가 150%</span></div><div class="amt">45,000<i>원</i></div></li>
+        <li><div class="nm"><b>더블 연장</b><span>숱추가 200%</span></div><div class="amt">50,000<i>원</i></div></li>
+        <li><div class="nm"><b>마스카라 연장</b><span>픽서 포함</span></div><div class="amt">75,000<i>원</i></div></li>
+        <li><div class="nm"><b>연장 리터치</b><span>2주이내, 1회</span></div><div class="amt">20,000<i>원</i></div></li>
+        <li><div class="nm"><b>연장 제거</b></div><div class="amt">10,000<i>원</i></div></li>
+        <li><div class="nm"><b>필터래쉬</b><span>디자인 연장</span></div><div class="amt">50,000<i>원</i></div></li>
+        <li><div class="nm"><b>무드래쉬</b><span>디자인 연장</span></div><div class="amt">60,000<i>원</i></div></li>
+        <li><div class="nm"><b>베이직 펌</b></div><div class="amt">35,000<i>원</i></div></li>
+        <li><div class="nm"><b>클리닉 펌</b></div><div class="amt">40,000<i>원</i></div></li>
+        <li><div class="nm"><b>블랙틴팅 펌</b></div><div class="amt">40,000<i>원</i></div></li>
+        <li><div class="nm"><b>올인원 케어 펌</b></div><div class="amt">45,000<i>원</i></div></li>
+        <li><div class="nm"><b>펌포인트 연장</b><span>플럽펌</span></div><div class="amt">80,000<i>원</i></div></li>
+        <li><div class="nm"><b>LED 펌포인트 연장</b></div><div class="amt">70,000<i>원</i></div></li>
+      </ul>
+    </div>
+
+    <div class="price-panel" id="price-member" role="tabpanel" aria-labelledby="ptab-member" hidden>
+      <h3>회원권</h3>
+      <p class="sub">속눈썹 연장·펌 3회 이용권입니다.</p>
+      <ul class="price-list">
+        <li><div class="nm"><b>연장 베이직 3회권 <em class="tag">실장님 사용 가능</em></b></div><div class="amt">111,000<i>원</i></div></li>
+        <li><div class="nm"><b>펌 베이직 3회권 <em class="tag">실장님 사용 가능</em></b></div><div class="amt">96,000<i>원</i></div></li>
+      </ul>
+      <p class="price-note">· 회원권은 실장님 시술에도 사용하실 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- pmu -->
+  <section class="pmu">
+    <p class="eyebrow">PMU · 반영구</p>
+    <h2>눈썹 · 입술 · 아이라인</h2>
+    <p class="body-copy">얼굴의 흐름을 먼저 보고, 오래 편안한 톤으로 디자인합니다. 반영구 시술은 <strong style="color:#F4EEE5">카카오채널 상담 후 일정을 확정</strong>합니다.</p>
+    <ul class="pmu-list">
+      <li><span class="no">01</span><div><b>눈썹</b><span>본연의 결을 따라 그리는 음영 — 그린 듯, 안 그린 듯.</span></div></li>
+      <li><span class="no">02</span><div><b>입술</b><span>창백해 보이던 입술에 혈색을 더하는 은은한 톤.</span></div></li>
+      <li><span class="no">03</span><div><b>아이라인</b><span>점막 라인을 채워 눈을 뜨는 순간부터 또렷하게.</span></div></li>
+    </ul>
+    <a class="btn" href="https://pf.kakao.com/_vteSn" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8 8 0 0 1-8 8H7l-4 3v-4.6A8 8 0 0 1 13 3a8 8 0 0 1 8 8.5z"/></svg>
+      카카오채널로 상담하기
+    </a>
+  </section>
+
+  <!-- academy -->
+  <section class="academy">
+    <p class="eyebrow">Academy</p>
+    <h2>속눈썹 수강</h2>
+    <p class="body-copy">시술만큼 수강도 1:1로. 현장에서 바로 쓰는 기술과 손의 감각을 전합니다.</p>
+    <div class="split">
+      <figure class="shot" style="position:relative">
+        <img src="assets/academy.jpg?v=2" alt="J ON U Eyelash Extensions Class — 속눈썹 연장 도안을 그리며 실습하는 제이온유 수강 클래스" loading="lazy">
+        <figcaption>J ON U CLASS</figcaption>
+      </figure>
+      <ul class="class-list">
+        <li><b>창업 정규반</b><span>기초부터 창업까지, 순서대로 배우는 과정</span></li>
+        <li><b>스킬업</b><span>이미 운영 중인 원장님을 위한 보완 클래스</span></li>
+        <li><b>원데이 클래스</b><span>하루에 배우는 핵심</span></li>
+      </ul>
+    </div>
+    <a class="btn btn-line" style="margin-top:18px;background:transparent;border-color:var(--brown);color:var(--brown-deep)" href="https://pf.kakao.com/_vteSn" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8 8 0 0 1-8 8H7l-4 3v-4.6A8 8 0 0 1 13 3a8 8 0 0 1 8 8.5z"/></svg>
+      수강 문의하기
+    </a>
+  </section>
+
+  <!-- director -->
+  <section class="director">
+    <div class="director-head">
+      <div class="director-head__txt">
+        <p class="eyebrow">Director</p>
+        <h2>대표원장</h2>
+        <p class="director-name">이재경</p>
+      </div>
+      <figure class="portrait">
+        <img src="assets/director.jpg?v=2" alt="제이온유 대표원장 이재경 — 크림 톤 배경의 화이트 수트 프로필 사진" loading="lazy">
+      </figure>
+    </div>
+    <div class="tbl" style="margin-top:24px">
+      <div class="tr"><div class="th">경력</div><div class="td">미용 경력 10년 이상</div></div>
+      <div class="tr"><div class="th">직함</div><div class="td">제이온유 대표원장</div></div>
+      <div class="tr"><div class="th">분야</div><div class="td">속눈썹 연장·펌 · PMU(눈썹·입술·아이라인) · 속눈썹 아카데미</div></div>
+    </div>
+  </section>
+
+  <!-- space -->
+  <section class="space" style="padding-top:0">
+    <p class="eyebrow">Space</p>
+    <h2>칠곡 왜관,<br>1층 스튜디오</h2>
+    <p class="body-copy">왜관 버거킹 뒤쪽, 지코바와 화이트 빨래방 옆 상가 1층입니다. 조용한 1:1 시술실에서 편안하게 쉬어 가세요.</p>
+    <div class="gallery">
+      <figure>
+        <img src="assets/space-hall.jpg?v=2" alt="제이온유 1:1 시술실 — 시술 베드와 링라이트, 수납장" loading="lazy">
+        <figcaption>1:1 시술실</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/room-detail.jpg?v=2" alt="제이온유 스튜디오 공간 — 아치형 거울과 크림 톤 복도" loading="lazy" style="object-position:50% 45%">
+        <figcaption>스튜디오 공간</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- december -->
+  <div class="december">
+    <img src="assets/december-tree.jpg?v=2" alt="12월 예약 안내 — 트리와 함께한 제이온유 안내 이미지" loading="lazy">
+    <div class="cap">
+      <a href="https://m.booking.naver.com/booking/13/bizes/993052?theme=place&amp;entry=pll&amp;lang=ko" target="_blank" rel="noopener">12월 예약하기</a>
+    </div>
+  </div>
+
+  <!-- reservation -->
+  <section class="resv">
+    <p class="eyebrow">Reservation</p>
+    <h2>예약과 상담</h2>
+    <p class="body-copy">속눈썹 연장·펌은 <strong>네이버 예약</strong>으로 바로 시간이 확정됩니다. PMU(눈썹·입술·아이라인)와 수강은 <strong>카카오채널 상담 후</strong> 일정을 잡습니다.</p>
+
+    <div class="resv-cards">
+      <div class="r-card">
+        <span class="label">Naver Booking</span>
+        <b>속눈썹 연장 · 펌</b>
+        <p>원하는 날짜와 시간을 바로 선택해 예약할 수 있습니다.</p>
+        <a class="btn btn-solid" href="https://m.booking.naver.com/booking/13/bizes/993052?theme=place&amp;entry=pll&amp;lang=ko" target="_blank" rel="noopener">네이버 예약으로 시간 확정</a>
+      </div>
+      <div class="r-card">
+        <span class="label">Kakao Channel</span>
+        <b>PMU · 속눈썹 수강</b>
+        <p>시술과 수강은 1:1 상담 후 일정을 확정합니다.</p>
+        <a class="btn btn-line" href="https://pf.kakao.com/_vteSn" target="_blank" rel="noopener">카카오채널로 상담</a>
+      </div>
+    </div>
+
+    <div class="deposit">
+      <b>예약금 안내</b>
+      <div class="amt"><span>속눈썹 시술</span><span>10,000원</span></div>
+      <div class="amt"><span>반영구(PMU) 시술</span><span>20,000원</span></div>
+      <p style="margin-top:9px">방문 시술 시 결제 금액에서 차감됩니다.</p>
+    </div>
+
+    <div class="notice">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a7 7 0 0 0-7 7c0 5-2 6-2 6h18s-2-1-2-6a7 7 0 0 0-7-7z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>
+      <span>원장님이 시술 중에는 유선전화를 받기 어렵습니다. 문의는 <b style="font-weight:500">카카오채널</b> 또는 <b style="font-weight:500">네이버 톡톡</b>으로 남겨 주세요.</span>
+    </div>
+  </section>
+
+  <!-- location -->
+  <section class="location" style="padding-top:0">
+    <p class="eyebrow">Location</p>
+    <h2>오시는 길</h2>
+    <div class="loc-rows">
+      <div class="loc-row">
+        <div class="th">주소</div>
+        <div class="td"><b>경북 칠곡군 왜관읍 중앙로 84-5 1층</b></div>
+      </div>
+      <div class="loc-row">
+        <div class="th">찾아가는 길</div>
+        <div class="td">왜관 버거킹 뒤쪽 · 지코바 옆 · 화이트 빨래방 옆 상가 1층</div>
+      </div>
+      <div class="loc-row">
+        <div class="th">영업시간</div>
+        <div class="td">월–금 10:00 – 21:00<br>토 10:00 – 17:00<br><em>일요일 휴무</em></div>
+      </div>
+      <div class="loc-row">
+        <div class="th">주차</div>
+        <div class="td">가게 바로 앞 주차 가능(1대 무료)<br>그 외 건물 주변 골목 주차 가능</div>
+      </div>
+    </div>
+    <div class="loc-actions">
+      <a class="btn" href="https://m.place.naver.com/place/1082001272/home" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        플레이스에서 보기
+      </a>
+      <a class="btn btn-solid" href="https://m.place.naver.com/place/1082001272/home" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>
+        길찾기
+      </a>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section class="faq">
+    <p class="eyebrow">FAQ</p>
+    <h2>자주 묻는 질문</h2>
+    <details>
+      <summary>예약금은 얼마이고, 어떻게 처리되나요?</summary>
+      <div class="ans">속눈썹 시술은 10,000원, 반영구(PMU) 시술은 20,000원입니다. 예약금은 방문 시술 시 결제 금액에서 그대로 차감됩니다.</div>
+    </details>
+    <details>
+      <summary>주차할 수 있나요?</summary>
+      <div class="ans">가게 바로 앞에 1대까지 무료로 주차할 수 있습니다. 자리가 없을 때는 건물 주변 골목에 주차하실 수 있습니다.</div>
+    </details>
+    <details>
+      <summary>전화로 문의할 수 있나요?</summary>
+      <div class="ans">원장님이 시술 중에는 유선전화를 받기 어렵습니다. <a href="https://pf.kakao.com/_vteSn" target="_blank" rel="noopener">카카오채널</a> 또는 <a href="https://m.place.naver.com/place/1082001272/home" target="_blank" rel="noopener">네이버 톡톡</a>으로 문의해 주세요.</div>
+    </details>
+  </section>
+
+  <footer>
+    <div class="fmark">
+      <div class="mark">J</div>
+      <div>
+        <b>제이온유</b>
+        <span>J ON U · BROW &amp; LASH STUDIO</span>
+      </div>
+    </div>
+    <p>경북 칠곡군 왜관읍 중앙로 84-5 1층<br>
+    월–금 10:00–21:00 · 토 10:00–17:00 (일요일 휴무)</p>
+    <div class="flinks">
+      <a href="https://m.booking.naver.com/booking/13/bizes/993052?theme=place&amp;entry=pll&amp;lang=ko" target="_blank" rel="noopener">네이버 예약</a>
+      <a href="https://pf.kakao.com/_vteSn" target="_blank" rel="noopener">카카오채널</a>
+      <a href="https://m.place.naver.com/place/1082001272/home" target="_blank" rel="noopener">네이버 플레이스</a>
+    </div>
+    <div class="copy">© 2026 J ON U</div>
+  </footer>
+</div>
+
+<!-- fixed bar -->
+<nav class="bar" aria-label="빠른 연결">
+  <div class="bar-in">
+    <a href="https://m.place.naver.com/place/1082001272/home" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg>
+      톡톡
+    </a>
+    <a href="https://pf.kakao.com/_vteSn" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8 8 0 0 1-8 8H7l-4 3v-4.6A8 8 0 0 1 13 3a8 8 0 0 1 8 8.5z"/></svg>
+      카톡
+    </a>
+    <a class="primary" href="https://m.booking.naver.com/booking/13/bizes/993052?theme=place&amp;entry=pll&amp;lang=ko" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+      네이버 예약
+    </a>
+  </div>
+</nav>
+<script>
+  (function(){
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.price-tabs [role="tab"]'));
+    if(!tabs.length) return;
+    function select(tab){
+      tabs.forEach(function(t){ t.setAttribute('aria-selected', t === tab ? 'true' : 'false'); });
+      Array.prototype.forEach.call(document.querySelectorAll('.price-panel'), function(p){
+        p.hidden = (p.id !== tab.getAttribute('aria-controls'));
+      });
+    }
+    tabs.forEach(function(tab){
+      tab.addEventListener('click', function(){ select(tab); });
+      tab.addEventListener('keydown', function(e){
+        var i = tabs.indexOf(tab), n = tabs.length, next = null;
+        if(e.key === 'ArrowRight') next = tabs[(i + 1) % n];
+        if(e.key === 'ArrowLeft') next = tabs[(i - 1 + n) % n];
+        if(next){ e.preventDefault(); next.focus(); select(next); }
+      });
+    });
+  })();
+</script>
+</body>
+</html>
